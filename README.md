@@ -20,7 +20,9 @@ Tooling: Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Application Insight
 
 🔐 Default Credentials
 For initial setup and testing, use the following credentials to access the administrative dashboard:
-Usernamr : Admin
+
+Username : Admin
+
 Password : 1234
 
 ⚙️ Installation & Setup
