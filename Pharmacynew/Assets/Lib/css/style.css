@@ -1,0 +1,184 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+}
+
+.container {
+  width: 80%;
+  max-width: auto;
+  margin: auto;
+}
+
+
+
+header {
+  background: #ffffff;
+  color: #004080;
+}
+
+.topbar {
+  background: #ffffff;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   
+  padding: 10px 0;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 5px;
+  background-color: bisque;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #004080;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 5px 8px;
+}
+
+
+
+.hero {
+  background-image: url('../../images/4.jpg');
+  padding: 50px ;
+  text-align: center;
+  color: white;
+}
+.hero h1{
+  font-size: 50px;
+}
+
+
+.about h2{
+  color: #004080;
+}
+.about p {
+  width: 600px;
+  text-align: justify;
+
+}
+
+.values h2 {
+  color: #004080;
+  font-size:20px;
+}
+
+.news {
+  
+  padding: 40px auto;
+  background-color: #004080;
+  color: #ffffff;
+  text-align: center;
+  
+}
+
+
+.about.values, .news, .publications {
+  padding: 30px 0;
+}
+
+
+
+.values ul, .news ul {
+  list-style: square inside;
+  margin-top: 10px;
+}
+
+footer {
+  background: #002244;
+  color: white;
+  padding: 20px 0;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li a {
+  color: #aaddff;
+  text-decoration: none;
+}
+
+footer p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+.values ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.values li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* General Section Styling */
+.brochure-section {
+  background-color: #f9f9f9;
+  padding: 40px 0;
+}
+
+/* Left Text Styling */
+.brochure-text {
+  padding: 0 30px;
+  line-height: 1.8;
+}
+
+/* Right Image Styling */
+.brochure-image {
+  max-height: 500px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Headings */
+.brochure-text h2 {
+  color: #198754; 
+}
+
+/* List Styling */
+.brochure-text ul {
+  padding-left: 20px;
+  line-height: 2;
+}
+.brochure-image-container {
+  padding: 20px;
+  padding-right: 40px; 
+  text-align: right;
+}
